@@ -37,6 +37,6 @@ A secure full-stack web application that allows users to register and manage net
 
 ## Project Phases
 
-**Phase 1:** Backend, Database, Authentication and Sockets  
-**Phase 2:** Connection Logging, Alerts and Frontend Integration  
-**Phase 3:** Network Security, Deployment and Final Submission
+Phase 1: backend, database, sockets, auth, encryption.
+Phase 2: frontend, integration, VM deployment.
+Phase 3: Nginx, UFW, Docker, HTTPS, submission
