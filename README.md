@@ -33,7 +33,7 @@ A secure full-stack web application that allows users to register and manage net
 ## Team
 
 **Team Member 1:** Fatima Shahid
-**Team Member 2:** ___________
+**Team Member 2:** Asma Azam
 
 ## Project Phases
 
