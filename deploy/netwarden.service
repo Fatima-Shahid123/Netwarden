@@ -1,0 +1,16 @@
+[Unit]
+Description=NetWarden FastAPI Backend
+After=network.target postgresql.service
+Requires=postgresql.service
+
+[Service]
+User=fatima
+Group=fatima
+WorkingDirectory=/opt/netwarden
+EnvironmentFile=/opt/netwarden/.env
+ExecStart=/opt/netwarden/.venv/bin/gunicorn -k uvicorn.workers.UvicornWorker -w 2 -b 192.168.64.20:8000 app.main:app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
